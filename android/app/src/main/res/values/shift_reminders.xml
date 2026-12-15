@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_channel">Lembretes do turno</string>
+    <string name="reminder_prepare_title">Seu turno começa logo</string>
+    <string name="reminder_water_title">Pausa para água</string>
+    <string name="reminder_meal_title">Pausa para comer</string>
+    <string name="reminder_daily_close_title">Hora de lançar ganhos e gastos</string>
+
+    <string-array name="reminder_prepare_messages">
+        <item>Seu turno começa em 15 min. Confira o que vai levar.</item>
+        <item>Faltam 15 min. Confira a bateria do celular e leve o carregador.</item>
+        <item>Seu turno está chegando. Separe água e um lanche.</item>
+        <item>Faltam 15 min. Dê uma olhada na sua meta de hoje.</item>
+        <item>Quase na hora. Confira o combustível ou a carga antes de sair.</item>
+        <item>Seu turno começa logo. Deixe celular, chaves e documentos à mão.</item>
+        <item>Faltam 15 min. Veja por onde você quer começar o turno.</item>
+        <item>Já vai sair? Confira se está com tudo para o turno.</item>
+        <item>Seu horário está chegando. Planeje onde pode fazer uma pausa hoje.</item>
+        <item>Em 15 min começa seu turno. Prepare o essencial e saia com calma.</item>
+    </string-array>
+    <string-array name="reminder_water_messages">
+        <item>Hora de beber água. Aproveite a próxima parada.</item>
+        <item>Na próxima pausa, tome uns goles de água.</item>
+        <item>Se estiver dirigindo, espere uma parada segura para beber água.</item>
+        <item>Sua garrafa está por perto? Aproveite para beber água.</item>
+        <item>Se puder parar agora, aproveite para se hidratar.</item>
+        <item>Que tal beber água antes de voltar à rua?</item>
+        <item>Aproveite a próxima parada para encher a garrafa, se precisar.</item>
+        <item>Parou um pouco? É uma boa hora para beber água.</item>
+        <item>Antes de retomar o trabalho, lembre de beber água.</item>
+        <item>Se a garrafa acabou, reabasteça quando puder.</item>
+    </string-array>
+    <string-array name="reminder_meal_messages">
+        <item>Reserve um momento para comer com calma.</item>
+        <item>Já fez uma refeição? Aproveite uma pausa no turno.</item>
+        <item>Se trouxe um lanche, este pode ser um bom momento para comer.</item>
+        <item>Faça uma pausa para comer e retome no seu ritmo.</item>
+        <item>Se ainda não comeu, separe uns minutos para uma refeição.</item>
+        <item>Na próxima parada, reserve um tempo para se alimentar.</item>
+        <item>Uma pausa para comer também faz parte do turno.</item>
+        <item>Que tal parar para comer antes de seguir?</item>
+        <item>Aproveite um intervalo para comer e beber água.</item>
+        <item>Se estiver em um atendimento, faça a pausa para comer quando terminar.</item>
+    </string-array>
+    <string-array name="reminder_daily_close_messages">
+        <item>Toque aqui para lançar seus ganhos e gastos de hoje e acompanhar sua meta.</item>
+        <item>Fim do dia chegando: registre quanto ganhou e gastou hoje no Giro na Rua.</item>
+        <item>Anote seus ganhos e gastos de hoje em poucos segundos para manter o caixa em dia.</item>
+        <item>Não deixe para depois: toque para fechar o dia e ver seu saldo atualizado.</item>
+        <item>Já anotou seus ganhos e despesas de hoje? Toque aqui para lançar agora.</item>
+        <item>Feche o caixa de hoje! Lançar seus ganhos e gastos ajuda a bater sua meta mensal.</item>
+    </string-array>
+</resources>

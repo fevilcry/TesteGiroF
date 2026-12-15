@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Giro na Rua</string>
+    <string name="title_activity_main">Giro na Rua</string>
+    <string name="package_name">br.com.gironarua.app</string>
+    <string name="custom_url_scheme">br.com.gironarua.app</string>
+    <string name="widget_title">Meta de hoje</string>
+    <string name="widget_open_app">Abra o aplicativo para ver sua meta</string>
+    <string name="widget_default_name">Profissional</string>
+    <string name="widget_good_morning">Bom dia</string>
+    <string name="widget_good_afternoon">Boa tarde</string>
+    <string name="widget_good_evening">Boa noite</string>
+    <string name="widget_greeting_name">Olá, %1$s</string>
+    <string name="widget_estimated">Meta de hoje · estimativa</string>
+    <string name="widget_progress">Progresso da meta de hoje</string>
+    <string name="widget_earned_label">Ganhos hoje</string>
+    <string name="widget_remaining_label">Falta para a meta</string>
+</resources>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#080b0e" />
+    <script>
+      (function () {
+        try {
+          var migrated = localStorage.getItem('giro_na_rua_system_theme_default_v1') === '1';
+          var raw = localStorage.getItem('giro_na_rua_app_data_v1');
+          var theme = 'system';
+          if (migrated && raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed.theme === 'string') {
+              theme = parsed.theme;
+            }
+          }
+          var resolved = theme;
+          if (
+            resolved !== 'clean-light' &&
+            resolved !== 'high-contrast-dark' &&
+            resolved !== 'asphalt-amber'
+          ) {
+            var dark =
+              typeof window.__GIRO_ANDROID_DARK__ === 'boolean'
+                ? window.__GIRO_ANDROID_DARK__
+                : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            resolved = dark ? 'high-contrast-dark' : 'clean-light';
+          }
+          document.documentElement.setAttribute('data-theme', resolved);
+          document.documentElement.style.colorScheme = resolved === 'clean-light' ? 'light' : 'dark';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute(
+              'content',
+              resolved === 'high-contrast-dark'
+                ? '#000000'
+                : resolved === 'asphalt-amber'
+                  ? '#0b0a09'
+                  : '#080b0e'
+            );
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Verba" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/N__vers_o_com_o_fundo_78adafd8_cbcc76ac.jpg" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/N__vers_o_com_o_fundo_78adafd8_cbcc76ac.jpg" />
+    <title>Verba | Controle financeiro simples no dia a dia</title>
+    <meta
+      name="description"
+      content="Acompanhe sua verba disponível, anote gastos em segundos e controle suas contas e metas com simplicidade."
+    />
+    <meta property="og:title" content="Verba — Controle Financeiro" />
+    <meta
+      property="og:description"
+      content="Veja quanto você tem disponível hoje, anote gastos rápidos e mantenha seu ritmo financeiro em dia."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
